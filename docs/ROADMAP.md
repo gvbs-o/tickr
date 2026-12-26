@@ -25,9 +25,9 @@ Para T10, consultar o design ou os frames exportados antes de implementar. Regis
 
 ## Como retomar
 
-1. Consultar `main`, [especificação](SPEC.md), [arquitetura](ARCHITECTURE.md), [instruções](../AGENTS.md) e PRs do Tickr pelo ID. Usar a data de São Paulo. Conferir o que já foi integrado e o que aguarda revisão.
+1. Consultar `development`, [especificação](SPEC.md), [arquitetura](ARCHITECTURE.md), [instruções](../AGENTS.md) e PRs do Tickr pelo ID. Usar a data de São Paulo. Conferir o que já foi integrado e o que aguarda revisão.
 2. Trabalhar em um tema por dia. Priorizar correções de PRs com falhas e depois o item vencido mais antigo com dependências integradas. Em caso de bloqueio, seguir para o próximo item elegível até a data de hoje. Manter as datas originais para comparar previsão e execução.
-3. Reutilizar a branch e o PR do item quando existirem. Identificar o PR com o ID no título. Atualizar a documentação na mesma tarefa e registrar evidências. O PR em revisão representa o trabalho pendente. A conclusão só vale quando a entrega validada estiver em `main`.
+3. Criar a branch do item a partir de `development` e abrir o PR com destino a `development`. Reutilizar a branch e o PR quando existirem. Identificar o PR com o ID no título. Atualizar a documentação na mesma tarefa e registrar evidências. O PR em revisão representa o trabalho pendente. A conclusão só vale quando a entrega validada estiver em `development`.
 4. Se faltar decisão de produto, registrar a pergunta e o impacto. Não presumir permissões, autenticação, importação de dados ou implantação. Se não houver trabalho elegível, informar o motivo na sessão. Depois de 08/01, retomar atrasos pelo mesmo critério e aguardar novos itens aprovados quando a lista terminar.
 
 ## Histórico de execução

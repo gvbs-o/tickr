@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## Fluxo de integração
+
+- Os PRs do roadmap passam a ter `development` como destino e as dependências são verificadas nessa branch.
+
 ## T01 — Jornada do solicitante
 
 - Mapeamento da abertura e do acompanhamento com critérios propostos para visibilidade, falha e repetição de envio.
