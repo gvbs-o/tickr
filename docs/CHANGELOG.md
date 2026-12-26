@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## Planejamento diário
+
+- Definição do primeiro ciclo de 14 temas com datas previstas, critérios de aceite e registro de execução por PR.
+
 ## Fase 0 — Revisão de direção
 
 - Definição de PostgreSQL como banco único planejado e de uma reescrita do zero guiada pelas jornadas do produto.

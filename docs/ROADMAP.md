@@ -1,0 +1,34 @@
+# Tickr — roteiro diário
+
+Primeiro ciclo previsto de 26/12/2026 a 08/01/2027, todos os dias no horário de Brasília. A meta é percorrer a jornada de abertura até a fila e a atribuição, com dados sintéticos. As datas são alvos de trabalho. A entrega depende das validações e revisões.
+
+| ID | Data prevista | Tema e critério de aceite | Depende de | Estado |
+| --- | --- | --- | --- | --- |
+| T01 | 26/12 | Solicitante — mapear abertura e acompanhamento, campos mínimos, visibilidade e tentativas repetidas. Registrar cenários de aceite. | — | Planejado |
+| T02 | 27/12 | Atendimento — desenhar fila, atribuição e estados do chamado, incluindo conflitos entre atendentes. | — | Planejado |
+| T03 | 28/12 | Supervisão — propor indicadores, regras de prazo e exemplos de cálculo. Destacar decisões de negócio pendentes. | — | Planejado |
+| T04 | 29/12 | Contrato da primeira jornada — consolidar campos, erros, permissões e resultados esperados da abertura até a fila. | T01, T02 | Planejado |
+| T05 | 30/12 | PostgreSQL — modelar chamados, autores, responsáveis e histórico. Validar criação do esquema em base descartável e unicidade do protocolo. | T04 | Planejado |
+| T06 | 31/12 | Backend — iniciar FastAPI com configuração por ambiente e conexão de teste ao PostgreSQL. Verificar que segredos ficam fora dos logs. | T05 | Planejado |
+| T07 | 01/01 | Abertura — implementar criação transacional com evento inicial. Testar rollback, concorrência e repetição após falha de comunicação. | T06 | Planejado |
+| T08 | 02/01 | Fila — consultar chamados confirmados com ordenação estável e escopo de acesso validado. Conferir entrada após abertura. | T07 | Planejado |
+| T09 | 03/01 | Atribuição — garantir que apenas um atendente assuma o chamado em disputa e registrar a transição no histórico. | T08 | Planejado |
+| T10 | 04/01 | Frontend — iniciar React, Vite e Tailwind, definir navegação mínima e validar o build. | T04 | Planejado |
+| T11 | 05/01 | Abertura na interface — integrar formulário, erros, prevenção de envio duplicado e confirmação do protocolo. | T07, T10 | Planejado |
+| T12 | 06/01 | Fila na interface — integrar consulta e atribuição, cobrindo carregamento, fila vazia e conflito. | T09, T10 | Planejado |
+| T13 | 07/01 | Aether Group — revisar consistência visual, navegação por teclado, foco e mensagens nas duas telas. | T11, T12 | Planejado |
+| T14 | 08/01 | Regressão — validar abertura, fila e disputa de atribuição com dados sintéticos. Documentar lacunas e propor o próximo ciclo. | T03, T13 | Planejado |
+
+## Como retomar
+
+1. Consultar `main`, [especificação](SPEC.md), [arquitetura](ARCHITECTURE.md), [instruções](../AGENTS.md) e PRs do Tickr pelo ID. Usar a data de São Paulo. Conferir o que já foi integrado e o que aguarda revisão.
+2. Trabalhar em um tema por dia. Priorizar correções de PRs com falhas e depois o item vencido mais antigo com dependências integradas. Em caso de bloqueio, seguir para o próximo item elegível até a data de hoje. Manter as datas originais para comparar previsão e execução.
+3. Reutilizar a branch e o PR do item quando existirem. Identificar o PR com o ID no título. Atualizar a documentação na mesma tarefa e registrar evidências. O PR em revisão representa o trabalho pendente. A conclusão só vale quando a entrega validada estiver em `main`.
+4. Se faltar decisão de produto, registrar a pergunta e o impacto. Não presumir permissões, autenticação, importação de dados ou implantação. Se não houver trabalho elegível, informar o motivo na sessão. Depois de 08/01, retomar atrasos pelo mesmo critério e aguardar novos itens aprovados quando a lista terminar.
+
+## Histórico de execução
+
+Adicionar uma linha por avanço ou bloqueio relevante no PR correspondente. Preservar as anteriores. Registrar a data real, o ID, o resultado, a evidência (PR ou commit), as validações e o próximo passo. Enquanto o PR estiver aberto, consultar também os [PRs em andamento](https://github.com/gvbs-o/tickr/pulls).
+
+| Data real | ID | Resultado | Evidência e validações | Próximo passo |
+| --- | --- | --- | --- | --- |

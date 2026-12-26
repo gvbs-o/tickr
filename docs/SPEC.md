@@ -16,6 +16,8 @@ Começar pela abertura até a entrada na fila. Definir campos mínimos, visibili
 
 ## Arquitetura e etapas
 
+O [roadmap diário](ROADMAP.md) organiza o primeiro ciclo por tema, dependências e critérios de aceite.
+
 A [arquitetura planejada](ARCHITECTURE.md) separa a interface React, a API FastAPI, as regras em Python e a persistência em PostgreSQL. A migração de stack é independente de uma eventual importação de dados históricos, cujo escopo permanece em aberto.
 
 | Fase | Escopo |
