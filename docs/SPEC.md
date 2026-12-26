@@ -24,6 +24,6 @@ A [arquitetura planejada](ARCHITECTURE.md) separa a interface React, a API FastA
 | --- | --- |
 | 0 — Fundação (atual) | Analisar o legado, inicializar o Git, reservar diretórios e documentar as decisões. |
 | 1 — Backend (planejada) | Validar a primeira jornada, definir regras e critérios de aceite, projetar o modelo PostgreSQL e implementar serviços Python e API FastAPI. |
-| 2 — Frontend (planejada) | Implementar primeiro a estrutura visual do [Tickr no Figma](https://www.figma.com/design/xIcppQHY0k32S9tsbwBLL8/Tickr?node-id=0-1) em React com Vite e Tailwind CSS. Integrar os fluxos validados à API nas entregas seguintes. |
+| 2 — Frontend (planejada) | Implementar primeiro a estrutura visual do [dashboard do Tickr no Figma](https://www.figma.com/design/xIcppQHY0k32S9tsbwBLL8/Tickr?node-id=3-5) em React com Vite e Tailwind CSS. Integrar os fluxos validados à API nas entregas seguintes. |
 | 3 — Integração Aether Group (planejada) | Definir identidade visual, padronizar componentes e navegação e preparar a integração ao portfólio. |
 | 4 — Validação e estabilização (planejada) | Testar as jornadas pelos novos critérios de aceite, verificar regressões e concorrência, revisar dependências e preparar eventual implantação. |

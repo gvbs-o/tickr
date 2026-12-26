@@ -13,11 +13,13 @@ Primeiro ciclo previsto de 26/12/2026 a 08/01/2027, todos os dias no horário de
 | T07 | 01/01 | Abertura — implementar criação transacional com evento inicial. Testar rollback, concorrência e repetição após falha de comunicação. | T06 | Planejado |
 | T08 | 02/01 | Fila — consultar chamados confirmados com ordenação estável e escopo de acesso validado. Conferir entrada após abertura. | T07 | Planejado |
 | T09 | 03/01 | Atribuição — garantir que apenas um atendente assuma o chamado em disputa e registrar a transição no histórico. | T08 | Planejado |
-| T10 | 04/01 | Primeira entrega de frontend — implementar a estrutura do [Tickr no Figma](https://www.figma.com/design/xIcppQHY0k32S9tsbwBLL8/Tickr?node-id=0-1) em React, Vite e Tailwind. Validar o build e comparar a tela com os frames de referência. | T04 | Planejado |
+| T10 | 04/01 | Primeira entrega de frontend — implementar a estrutura do [dashboard do Tickr no Figma](https://www.figma.com/design/xIcppQHY0k32S9tsbwBLL8/Tickr?node-id=3-5) em React, Vite e Tailwind. Validar o build e comparar a tela com os frames de referência. | T04 | Planejado |
 | T11 | 05/01 | Abertura na interface — integrar formulário, erros, prevenção de envio duplicado e confirmação do protocolo. | T07, T10 | Planejado |
 | T12 | 06/01 | Fila na interface — integrar consulta e atribuição, cobrindo carregamento, fila vazia e conflito. | T09, T10 | Planejado |
 | T13 | 07/01 | Aether Group — revisar consistência visual, navegação por teclado, foco e mensagens nas duas telas. | T11, T12 | Planejado |
 | T14 | 08/01 | Regressão — validar abertura, fila e disputa de atribuição com dados sintéticos. Documentar lacunas e propor o próximo ciclo. | T03, T13 | Planejado |
+
+Referência do T10 — instância `3:5`, Visão geral, aba Resumo, 1512 × 982 px. Reproduzir a navegação lateral (Análises, Operação e Administração), a ação “Novo chamado”, filtros de equipe e período, três abas, quatro indicadores, gráfico de linhas de abertos e resolvidos, rosca por categoria e tabela de chamados recentes. Usar dados sintéticos para a apresentação. A [sessão de captura](https://app.devin.ai/sessions/57868d94f7ab447aa20bc19a25816f4a) contém o PNG individual para comparação.
 
 Para T10, consultar o design ou os frames exportados antes de implementar. Registrar no PR os frames utilizados, as capturas da implementação e eventuais diferenças. Se faltar acesso à referência, registrar o bloqueio. T11 e T12 devem reutilizar a estrutura validada.
 

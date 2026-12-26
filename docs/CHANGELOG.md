@@ -2,7 +2,7 @@
 
 ## Planejamento diário
 
-- Adoção do design do Tickr no Figma como referência da primeira entrega de frontend (T10).
+- Adoção do dashboard do Tickr no Figma (instância `3:5`, aba Resumo) como referência da primeira entrega de frontend (T10).
 - Definição do primeiro ciclo de 14 temas com datas previstas, critérios de aceite e registro de execução por PR.
 
 ## Fase 0 — Revisão de direção
