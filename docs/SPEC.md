@@ -26,6 +26,7 @@ A [análise do legado](LEGACY_ANALYSIS.md) descreve o sistema em Streamlit, Pyth
 | Título ou descrição em branco, inclusive só com espaços, ou categoria ausente | Indicar cada campo inválido e preservar o preenchimento. Nenhum chamado entra na fila. |
 | Envio válido | Um protocolo único identifica o mesmo chamado na confirmação, na lista, no detalhe e na fila. O histórico começa com uma abertura. |
 | Clique duplo ou resposta perdida após gravação | A nova tentativa do mesmo envio recupera o protocolo original, com uma única abertura e uma única entrada na fila. |
+| A resposta se perde e um atendente assume o chamado antes da nova tentativa | O reenvio recupera o protocolo original e preserva o responsável, o estado atual e o histórico. Não gera outra abertura nem devolve o chamado à fila de disponíveis. |
 | Falha antes de confirmar a gravação | Nenhum registro parcial fica visível. Permitir tentar novamente com os dados preenchidos. |
 | Novo envio intencional com conteúdo idêntico | Gerar outro protocolo. A repetição é identificada pela tentativa de envio, não pelo texto. |
 | Mudança de estado com anotação interna | Atualizar o estado e o histórico público do solicitante sem expor a anotação interna. |
