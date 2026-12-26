@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## Replanejamento do T05
+
+- Divisão do T05 de 30/12 em modelagem, migração e testes de integridade até 01/01. T06 e T07 passam para 02 e 03/01. T08 e T09 passam para 05 e 06/01. T11 a T14 passam para 07 a 10/01. O dashboard segue em 04/01 e o ciclo termina em 10/01.
+
 ## Fluxo de integração
 
 - Os PRs do roadmap passam a ter `development` como destino e as dependências são verificadas nessa branch.
