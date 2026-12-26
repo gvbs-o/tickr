@@ -33,13 +33,13 @@ As duas árvores irmãs têm `entrypoint.py` e `src/app/main.py`. O início da a
 - `config/path.json` e `config/paths.py` definem caminhos, inclusive `_req_schema/_raw/` para configurações. Há `frontend/.streamlit/config.toml`, `pyproject.toml`, `requirements.txt` e scripts auxiliares como `scripts/seed_lake.py`. Os serviços de eventos e roteamento consultam `APP_ENV` com padrão `prod`.
 - A API 0.2.0 declara `DATABRICKS_HOST`, `DATABRICKS_HTTP_PATH`, `DATABRICKS_CATALOG`, `DATABRICKS_SCHEMA` e `DATABRICKS_TOKEN`. Há um `.env` local. Os valores e o ambiente ativo ficaram fora da análise.
 
-## Hipóteses, riscos e pendências
+## Hipóteses e riscos observados no desenho legado
 
-- **Origem dos usuários.** A versão 0.2.0 parece mais compatível com o cliente pela rota de atualização. Confirmar qual versão atende a aplicação e como os perfis locais são sincronizados. Um login aceito pela API pode ficar sem perfil no DuckDB.
-- **Dados sensíveis.** `authenticate_user()` imprime o payload com senha. Priorizar a remoção desse registro no legado em tarefa própria e impedir sua reprodução na migração.
-- **Consistência.** Duas gravações simultâneas podem escolher a mesma sequência. Uma falha no processamento após gravar o Parquet pode deixar a fila desatualizada e provocar duplicidade na repetição. Verificar concorrência, recuperação e invalidação de cache.
-- **Dependências da interface.** Confirmar quais consultas e cópias de `requests.parquet` ainda são usadas. Mapear regras embutidas em páginas, sessão e SQL antes de deslocá-las para serviços.
+- **Origem dos usuários.** A versão 0.2.0 parece mais compatível com o cliente pela rota de atualização. A versão ativa e a sincronização dos perfis são incertas. Um login aceito pela API pode ficar sem perfil no DuckDB.
+- **Dados sensíveis.** `authenticate_user()` imprime o payload com senha.
+- **Consistência.** Duas gravações simultâneas podem escolher a mesma sequência. Uma falha no processamento após gravar o Parquet pode deixar a fila desatualizada e provocar duplicidade na repetição.
+- **Dependências da interface.** Há regras distribuídas entre páginas, sessão e SQL. O uso efetivo das cópias de `requests.parquet` permanece incerto.
 
-## Início sugerido da Fase 1
+## Uso no novo produto
 
-Caracterizar a leitura da fila com dados sintéticos. Incluir chamados abertos e encerrados, empates de prioridade e datas distintas. Registrar as colunas, a ordem e os indicadores de SLA esperados no legado e comparar com o primeiro serviço Python independente de Streamlit antes de expô-lo na API.
+Este levantamento orienta o [mapa de jornadas](SPEC.md) e as [melhorias propostas](ARCHITECTURE.md). As incertezas sobre o ambiente antigo só precisam ser resolvidas se forem relevantes para uma jornada ou uma futura importação de dados.

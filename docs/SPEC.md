@@ -1,21 +1,27 @@
 # Especificação do Tickr
 
-O Tickr é o produto de gestão de chamados da Aether Group. A migração gradual deve preservar os fluxos de atendimento, as regras operacionais e os resultados das consultas enquanto separa interface, serviços e persistência.
+O Tickr é o produto de gestão de chamados da Aether Group. O objetivo é reescrever a aplicação do zero, modernizar a stack e melhorar a experiência de quem solicita, atende e acompanha chamados.
 
-## Arquitetura
+A [análise do legado](LEGACY_ANALYSIS.md) descreve o sistema em Streamlit, Python, DuckDB e Parquet. Suas telas, consultas, regras e integrações servem como referências. Cada jornada terá critérios de aceite próprios, sem obrigação de reproduzir o comportamento antigo.
 
-O legado combina Python, Streamlit, Pandas, DuckDB, Parquet e uma API de usuários com variantes locais. A [análise](LEGACY_ANALYSIS.md) registra as evidências e incertezas.
+## Jornadas candidatas para validação
 
-O destino planejado usa React, Vite e Tailwind CSS no frontend e FastAPI no backend. Serviços Python independentes da interface concentram as regras. O backend controla o acesso ao DuckDB e aos arquivos Parquet existentes. A [arquitetura](ARCHITECTURE.md) detalha os limites e as decisões em aberto.
+| Participante | Necessidade | Melhoria proposta |
+| --- | --- | --- |
+| Solicitante | Abrir e acompanhar um chamado | Receber um protocolo único e consultar o andamento pelo histórico. |
+| Atendente | Localizar, assumir e resolver chamados | Ver a fila atualizada após cada operação e evitar atribuições simultâneas conflitantes. |
+| Supervisão | Acompanhar demanda e prazos | Consultar indicadores calculados sobre os mesmos dados da fila. |
 
-## Etapas
+Começar pela abertura até a entrada na fila. Definir campos mínimos, visibilidade, estado inicial e comportamento em caso de repetição ou falha antes de modelar os dados.
+
+## Arquitetura e etapas
+
+A [arquitetura planejada](ARCHITECTURE.md) separa a interface React, a API FastAPI, as regras em Python e a persistência em PostgreSQL. A migração de stack é independente de uma eventual importação de dados históricos, cujo escopo permanece em aberto.
 
 | Fase | Escopo |
 | --- | --- |
-| 0 — Fundação (atual) | Analisar o legado, inicializar o Git na `main`, reservar diretórios e documentar a estratégia. |
-| 1 — Backend (planejada) | Identificar e isolar regras, organizar serviços Python e expor operações via FastAPI. Preservar consultas, gravações e resultados existentes. |
-| 2 — Frontend (planejada) | Mapear páginas e perfis do Streamlit, iniciar React com Vite e Tailwind CSS, reproduzir fluxos e integrar a API. |
+| 0 — Fundação (atual) | Analisar o legado, inicializar o Git, reservar diretórios e documentar as decisões. |
+| 1 — Backend (planejada) | Validar a primeira jornada, definir regras e critérios de aceite, projetar o modelo PostgreSQL e implementar serviços Python e API FastAPI. |
+| 2 — Frontend (planejada) | Desenhar os fluxos validados em React com Vite e Tailwind CSS e integrar a API. |
 | 3 — Integração Aether Group (planejada) | Definir identidade visual, padronizar componentes e navegação e preparar a integração ao portfólio. |
-| 4 — Validação e estabilização (planejada) | Executar regressão, comparar fluxos e resultados com o legado, revisar dependências e preparar eventual implantação. |
-
-A Fase 0 termina com a estrutura e a documentação versionadas. A implementação funcional começa na Fase 1.
+| 4 — Validação e estabilização (planejada) | Testar as jornadas pelos novos critérios de aceite, verificar regressões e concorrência, revisar dependências e preparar eventual implantação. |
