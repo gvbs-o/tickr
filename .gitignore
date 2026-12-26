@@ -1,0 +1,64 @@
+# Python e ambientes locais
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.conda/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+
+# Node, Vite e artefatos de build
+node_modules/
+.vite/
+*.tsbuildinfo
+build/
+dist/
+coverage/
+.cache/
+
+# Configuração privada e credenciais
+.env
+.env.*
+*.env
+.envrc
+.npmrc
+.pypirc
+.streamlit/secrets.toml
+credentials*
+secrets*
+*.pem
+*.key
+*.p12
+*.pfx
+*token*.txt
+*token*.json
+
+# Bases, saídas operacionais e cópias do legado
+legacy/
+data/
+_lake/
+outputs/
+*.duckdb*
+*.db
+*.db-*
+*.sqlite*
+*.wal
+*.parquet
+*.csv
+*.xlsx
+*.bak
+
+# Temporários e arquivos locais
+.tmp/
+tmp/
+*.tmp*
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
