@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## T01 — Jornada do solicitante
+
+- Mapeamento da abertura e do acompanhamento com critérios propostos para visibilidade, falha e repetição de envio.
+
 ## Planejamento diário
 
 - Adoção do dashboard do Tickr no Figma (instância `3:5`, aba Resumo) como referência da primeira entrega de frontend (T10).

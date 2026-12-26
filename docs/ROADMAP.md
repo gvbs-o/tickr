@@ -4,7 +4,7 @@ Primeiro ciclo previsto de 26/12/2026 a 08/01/2027, todos os dias no horário de
 
 | ID | Data prevista | Tema e critério de aceite | Depende de | Estado |
 | --- | --- | --- | --- | --- |
-| T01 | 26/12 | Solicitante — mapear abertura e acompanhamento, campos mínimos, visibilidade e tentativas repetidas. Registrar cenários de aceite. | — | Planejado |
+| T01 | 26/12 | Solicitante — mapear abertura e acompanhamento, campos mínimos, visibilidade e tentativas repetidas. Registrar [cenários de aceite](SPEC.md#t01--jornada-proposta-do-solicitante). | — | Em revisão |
 | T02 | 27/12 | Atendimento — desenhar fila, atribuição e estados do chamado, incluindo conflitos entre atendentes. | — | Planejado |
 | T03 | 28/12 | Supervisão — propor indicadores, regras de prazo e exemplos de cálculo. Destacar decisões de negócio pendentes. | — | Planejado |
 | T04 | 29/12 | Contrato da primeira jornada — consolidar campos, erros, permissões e resultados esperados da abertura até a fila. | T01, T02 | Planejado |
@@ -36,3 +36,4 @@ Adicionar uma linha por avanço ou bloqueio relevante no PR correspondente. Pres
 
 | Data real | ID | Resultado | Evidência e validações | Próximo passo |
 | --- | --- | --- | --- | --- |
+| 26/12/2026 | T01 | Jornada proposta para revisão | [848d119](https://github.com/gvbs-o/tickr/commit/848d1190ce9174b847f3681accfa7208f6cafb56) — revisão documental de sete cenários | Validar campos e visibilidade em T04 após T02. |
