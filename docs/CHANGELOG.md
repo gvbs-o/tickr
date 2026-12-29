@@ -1,5 +1,9 @@
 # Histórico de mudanças
 
+## Ambiente do Devin
+
+- Inclusão do blueprint no repositório para permitir a sincronização pelo GitHub e a clonagem de `development`.
+
 ## T01 — Jornada do solicitante
 
 - Mapeamento da abertura e do acompanhamento com critérios propostos para visibilidade, falha e repetição de envio.
