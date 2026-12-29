@@ -1,2 +1,16 @@
 clone:
   ref: development
+initialize: |
+  # e.g. curl -LsSf https://astral.sh/uv/install.sh | sh
+maintenance: |
+  # e.g. npm install
+knowledge:
+  - name: lint
+    contents: |
+      # npm run lint
+  - name: test
+    contents: |
+      # npm test
+  - name: build
+    contents: |
+      # npm run build
